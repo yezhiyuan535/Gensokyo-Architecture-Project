@@ -1,11 +1,11 @@
 {
-  "mesh_objects": 140,
-  "unique_meshes": 58,
-  "unique_tris": 315324,
-  "instanced_tris": 434145,
-  "unique_materials": 47,
-  "unique_images": 131,
-  "blend_mb": 82.67,
-  "glb_mb": 110.33,
-  "fbx_mb": 82.55
+  "mesh_objects": 143,
+  "unique_meshes": 61,
+  "unique_tris": 348288,
+  "instanced_tris": 467109,
+  "unique_materials": 49,
+  "unique_images": 138,
+  "blend_mb": 88.95,
+  "glb_mb": 119.84,
+  "fbx_mb": 89.12
 }
