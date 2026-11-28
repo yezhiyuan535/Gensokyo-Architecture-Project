@@ -7,6 +7,10 @@
 
 ---
 
+## 开发版本
+
+[查看 v1.4.0 第一轮减面记录及验收结果](v1.4.0/README.md)。
+
 ## 下载资产包（分为两大独立包 · [GitHub Releases](https://github.com/yezhiyuan535/Gensokyo-Architecture-Project/releases/tag/v1.1.0-hakurei-shrine)）
 
 | 资产包 | 文件名 | 大小 | 内含格式与内容 | 直接下载 |

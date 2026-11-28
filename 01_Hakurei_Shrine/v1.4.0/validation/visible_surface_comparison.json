@@ -1,0 +1,44 @@
+{
+  "01_Torii_And_Stairs": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00067,
+    "pixels_with_delta_gt_12": 0
+  },
+  "02_Haiden_Entrance": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00223,
+    "pixels_with_delta_gt_12": 0
+  },
+  "03_Haiden_Interior": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00862,
+    "pixels_with_delta_gt_12": 0
+  },
+  "04_Roof_Valley": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00032,
+    "pixels_with_delta_gt_12": 0
+  },
+  "05_Shamusho": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00075,
+    "pixels_with_delta_gt_12": 0
+  },
+  "06_Pond_Bridge": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00034,
+    "pixels_with_delta_gt_12": 0
+  },
+  "07_Hokora": {
+    "rays": 2016,
+    "depth_changes_over_0_5mm": 0,
+    "mean_rgb_change_8bit": 0.00014,
+    "pixels_with_delta_gt_12": 0
+  }
+}

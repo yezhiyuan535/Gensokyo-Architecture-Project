@@ -1,0 +1,187 @@
+{
+  "unique_triangles_removed": 49583,
+  "by_rule": {
+    "zero_area": 4858,
+    "exact_duplicate": 4892,
+    "inside_opaque_solid": 29273,
+    "inside_roof_shell": 10560
+  },
+  "modules": {
+    "M01_MainHall": {
+      "01_Foundation_Plinth": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 605,
+        "inside_roof_shell": 0
+      },
+      "02_Floor_And_Engawa": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 222,
+        "inside_roof_shell": 0
+      },
+      "03_Structure_Timber": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 338,
+        "inside_roof_shell": 0
+      },
+      "04_Walls_With_Openings": {
+        "zero_area": 4858,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 387,
+        "inside_roof_shell": 0
+      },
+      "06_Stairs_And_Balustrades": {
+        "zero_area": 0,
+        "exact_duplicate": 4656,
+        "inside_opaque_solid": 1343,
+        "inside_roof_shell": 0
+      },
+      "10_RoofWall_Soffits_And_Gables": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 20,
+        "inside_roof_shell": 0
+      },
+      "11_Cedar_Roof_Joint_Closure": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 0,
+        "inside_roof_shell": 560
+      },
+      "05b_Continuous_Kawara": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 0,
+        "inside_roof_shell": 2702
+      },
+      "05c_Roof_Trim_And_Rafters": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 68,
+        "inside_roof_shell": 7298
+      },
+      "07_Door_Precision_Frames_And_Tracks": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 410,
+        "inside_roof_shell": 0
+      },
+      "08_Window_Precision_Frames_And_Hoods": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 99,
+        "inside_roof_shell": 0
+      },
+      "09_Precision_Arch_Details": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 96,
+        "inside_roof_shell": 0
+      }
+    },
+    "M02_Shamusho": {
+      "M02_Engawa_Floor": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 394,
+        "inside_roof_shell": 0
+      },
+      "M02_Walls_Structure": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 1428,
+        "inside_roof_shell": 0
+      },
+      "M02_Roof_Kirizuma": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 374,
+        "inside_roof_shell": 0
+      },
+      "M02_Foundation": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 32,
+        "inside_roof_shell": 0
+      }
+    },
+    "M03_Myojin_Torii": {
+      "M03_Myojin_Torii": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 760,
+        "inside_roof_shell": 0
+      }
+    },
+    "M04_Chozuya": {
+      "M04_Chozuya_Pavilion": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 1174,
+        "inside_roof_shell": 0
+      }
+    },
+    "M05_Ema_Rack": {
+      "M05_Ema_Rack": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 320,
+        "inside_roof_shell": 0
+      }
+    },
+    "M05_Noticeboard": {
+      "M05_Noticeboard": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 72,
+        "inside_roof_shell": 0
+      }
+    },
+    "M09_Hokora": {
+      "M09_Hokora_Shrine": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 3744,
+        "inside_roof_shell": 0
+      }
+    },
+    "M09_Pond_Bridge": {
+      "M09_Pond_Bridge": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 152,
+        "inside_roof_shell": 0
+      }
+    },
+    "M10_Stairs_Paths_Fences": {
+      "M10_Stairs_Paths_Fences": {
+        "zero_area": 0,
+        "exact_duplicate": 132,
+        "inside_opaque_solid": 3200,
+        "inside_roof_shell": 0
+      }
+    },
+    "M13_Shrine_Connector_Honden": {
+      "M13_Watarir\u014dka_Corridor": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 2180,
+        "inside_roof_shell": 0
+      },
+      "M13_Heiden_Corridor": {
+        "zero_area": 0,
+        "exact_duplicate": 0,
+        "inside_opaque_solid": 3844,
+        "inside_roof_shell": 0
+      },
+      "M13_Inner_Honden": {
+        "zero_area": 0,
+        "exact_duplicate": 104,
+        "inside_opaque_solid": 8011,
+        "inside_roof_shell": 0
+      }
+    }
+  }
+}
